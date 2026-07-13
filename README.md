@@ -19,3 +19,43 @@ This project demonstrates a simple end-to-end music generation workflow using MI
 - Trained model: output/music_model.keras
 - Notes mapping: output/notes.pkl
 - Generated MIDI: output/generated_music.mid
+
+## Share this project
+To show this project to other people, push it to GitHub and share the repository URL.
+
+Example commands:
+```bash
+git add .
+git commit -m "Add music generation and object tracking demo"
+git push origin main
+```
+
+Example links:
+- GitHub profile: https://github.com/krishnaveer78
+- GitHub repo: https://github.com/krishnaveer78/music_generation_project
+- GitHub Pages demo: https://krishnaveer78.github.io/music_generation_project/
+
+To publish the demo page:
+1. Push your repo to GitHub.
+2. Go to repository Settings → Pages.
+3. Select branch `main` and folder `/docs`.
+4. Save and wait for the page URL to appear.
+
+## Object Detection and Tracking (Task 4)
+This project also includes a real-time object detection and tracking demo using OpenCV and YOLOv3-tiny.
+
+### Run the demo
+```bash
+python object_detection_tracking.py --source 0
+```
+
+### Options
+- `--source 0` : use the default webcam
+- `--source path\to\video.mp4` : use a video file
+- `--output tracked.mp4` : save the processed output video
+- `--conf 0.5` : set detection confidence threshold
+- `--nms 0.4` : set non-max suppression threshold
+
+### Notes
+- The script downloads YOLO configuration, weights, and COCO class labels into `yolo/` automatically.
+- Press `q` to close the display window.
