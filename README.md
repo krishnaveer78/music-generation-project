@@ -32,14 +32,22 @@ git push origin main
 
 Example links:
 - GitHub profile: https://github.com/krishnaveer78
-- GitHub repo: https://github.com/krishnaveer78/music_generation_project
-- GitHub Pages demo: https://krishnaveer78.github.io/music_generation_project/
+- GitHub repo: https://github.com/krishnaveer78/music-generation-project
+- GitHub Pages demo: https://krishnaveer78.github.io/music-generation-project/
+
+Important: the actual repo remote is `music-generation-project`, not `music_generation_project`.
 
 To publish the demo page:
 1. Push your repo to GitHub.
 2. Go to repository Settings → Pages.
 3. Select branch `main` and folder `/docs`.
-4. Save and wait for the page URL to appear.
+4. Save and wait a few minutes for the page URL to become active.
+
+If the page still shows "Not Found":
+- Confirm the repo is pushed to GitHub at `https://github.com/krishnaveer78/music-generation-project`
+- Confirm the branch is `main`
+- Confirm GitHub Pages is enabled for the `/docs` folder
+- Wait a few minutes after saving settings, then refresh the page
 
 ## Object Detection and Tracking (Task 4)
 This project also includes a real-time object detection and tracking demo using OpenCV and YOLOv3-tiny.
