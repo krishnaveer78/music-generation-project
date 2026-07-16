@@ -3,37 +3,106 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Music Generation Project</title>
+  <title>AI Music Generation Project</title>
+  <meta name="description" content="A Python-based AI music generation project with MIDI training and object detection demos." />
   <style>
-    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; background: #f4f7fb; color: #20232a; }
-    main { max-width: 760px; margin: auto; padding: 24px; background: #fff; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
-    h1 { margin-top: 0; }
-    a { color: #0066cc; text-decoration: none; }
+    :root {
+      color-scheme: dark;
+      --bg: #07111f;
+      --card: #0f1b2f;
+      --text: #f4f7fb;
+      --muted: #9fb0c8;
+      --accent: #72e3ff;
+      --accent-2: #8f7cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+      background: linear-gradient(135deg, var(--bg), #162642);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 24px;
+    }
+    main {
+      max-width: 860px;
+      margin: auto;
+      padding: 32px;
+      background: rgba(15, 27, 47, 0.95);
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #07111f;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    p { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    code { background: #eef2f7; padding: 2px 6px; border-radius: 4px; }
-    pre { background: #ebeff4; padding: 16px; border-radius: 8px; overflow-x: auto; }
+    code {
+      background: rgba(255,255,255,0.08);
+      padding: 2px 7px;
+      border-radius: 6px;
+      color: #d6e8ff;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 24px;
+    }
+    .card {
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .card h3 { margin-top: 0; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Music Generation Project</h1>
-    <p>This repository contains a music generation workflow plus a real-time object detection demo.</p>
-    <h2>How to use</h2>
+    <div class="badge">Live GitHub Pages Demo</div>
+    <h1>AI Music Generation Project</h1>
+    <p>This repository showcases an end-to-end Python workflow for generating music with MIDI data and an LSTM model, along with a real-time object detection demo.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Run the music generator</h3>
+        <p><code>python train_music_lstm.py</code></p>
+      </div>
+      <div class="card">
+        <h3>Run object tracking</h3>
+        <p><code>python object_detection_tracking.py --source 0</code></p>
+      </div>
+    </div>
+
+    <h2>Project files</h2>
     <ul>
-      <li>Run the music generator with: <code>python train_music_lstm.py</code></li>
-      <li>Run object detection with: <code>python object_detection_tracking.py --source 0</code></li>
-    </ul>
-    <h2>Files</h2>
-    <ul>
-      <li><strong>README.md</strong> — project instructions</li>
-      <li><strong>train_music_lstm.py</strong> — music generation script</li>
-      <li><strong>object_detection_tracking.py</strong> — YOLO detection and tracking demo</li>
+      <li><strong>README.md</strong> — setup instructions and usage details</li>
+      <li><strong>train_music_lstm.py</strong> — music generation training script</li>
+      <li><strong>object_detection_tracking.py</strong> — YOLO-based detection and tracking demo</li>
       <li><strong>requirements.txt</strong> — Python dependencies</li>
     </ul>
-    <h2>Publish on GitHub Pages</h2>
-    <p>To publish this project as a website, enable GitHub Pages for the <strong>docs</strong> folder in repository settings.</p>
-    <p>Then share the URL:</p>
-    <p><code>https://krishnaveer78.github.io/music_generation_project/</code></p>
+
+    <h2>GitHub Pages</h2>
+    <p>This site is published through GitHub Pages from the <strong>docs</strong> folder. You can open the repository here:</p>
+    <p><a href="https://github.com/krishnaveer78/music-generation-project" target="_blank" rel="noopener">View the GitHub repository</a></p>
   </main>
 </body>
 </html>
