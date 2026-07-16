@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Generation Chatbot</title>
+  <meta name="description" content="A GitHub Pages-friendly chatbot UI for the music generation project." />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GitHub Pages • Static web app</p>
+        <h1>Music Generation Chatbot</h1>
+        <p class="lead">This project now runs entirely in the browser with HTML, CSS, and JavaScript. It provides a working chatbot experience without needing Python or a backend server.</p>
+      </div>
+      <div class="hero-card">
+        <h2>What changed</h2>
+        <ul>
+          <li>Built a fully static GitHub Pages UI</li>
+          <li>Removed the need for Flask/Python runtime</li>
+          <li>Added a browser-based music idea generator</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <article class="panel">
+        <h3>Available on GitHub Pages</h3>
+        <p>Chatbot FAQ responses, interactive prompts, and a JavaScript music idea generator work directly in the browser.</p>
+      </article>
+      <article class="panel">
+        <h3>Not available without Python</h3>
+        <p>Model training, MIDI file generation, and real object tracking require a server-side Python environment and are not available here.</p>
+      </article>
+    </section>
+
+    <section class="chat-panel">
+      <div class="chat-header">
+        <h2>Project assistant</h2>
+        <span class="status">Online</span>
+      </div>
+      <div id="chatMessages" class="chat-messages"></div>
+      <div class="quick-actions">
+        <button class="chip" data-message="Tell me about this project">About the project</button>
+        <button class="chip" data-message="Generate a sample melody">Generate melody</button>
+        <button class="chip" data-message="What features are unavailable on GitHub Pages?">Unavailable features</button>
+      </div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Ask about the project or request a melody..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

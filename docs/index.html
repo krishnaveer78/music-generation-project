@@ -3,106 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Music Generation Project</title>
-  <meta name="description" content="A Python-based AI music generation project with MIDI training and object detection demos." />
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #07111f;
-      --card: #0f1b2f;
-      --text: #f4f7fb;
-      --muted: #9fb0c8;
-      --accent: #72e3ff;
-      --accent-2: #8f7cff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      line-height: 1.7;
-      background: linear-gradient(135deg, var(--bg), #162642);
-      color: var(--text);
-      min-height: 100vh;
-      padding: 24px;
-    }
-    main {
-      max-width: 860px;
-      margin: auto;
-      padding: 32px;
-      background: rgba(15, 27, 47, 0.95);
-      border-radius: 20px;
-      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
-      border: 1px solid rgba(255,255,255,0.08);
-    }
-    h1 {
-      margin-top: 0;
-      font-size: 2rem;
-      margin-bottom: 12px;
-    }
-    .badge {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2));
-      color: #07111f;
-      font-weight: 700;
-      font-size: 0.9rem;
-      margin-bottom: 16px;
-    }
-    p { color: var(--muted); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    code {
-      background: rgba(255,255,255,0.08);
-      padding: 2px 7px;
-      border-radius: 6px;
-      color: #d6e8ff;
-    }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    .grid {
-      display: grid;
-      gap: 16px;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      margin-top: 24px;
-    }
-    .card {
-      padding: 16px;
-      border-radius: 14px;
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.08);
-    }
-    .card h3 { margin-top: 0; }
-  </style>
+  <title>Music Generation Chatbot</title>
+  <meta name="description" content="A GitHub Pages-friendly chatbot UI for the music generation project." />
+  <link rel="stylesheet" href="./assets/styles.css" />
 </head>
 <body>
-  <main>
-    <div class="badge">Live GitHub Pages Demo</div>
-    <h1>AI Music Generation Project</h1>
-    <p>This repository showcases an end-to-end Python workflow for generating music with MIDI data and an LSTM model, along with a real-time object detection demo.</p>
-
-    <div class="grid">
-      <div class="card">
-        <h3>Run the music generator</h3>
-        <p><code>python train_music_lstm.py</code></p>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GitHub Pages • Static web app</p>
+        <h1>Music Generation Chatbot</h1>
+        <p class="lead">This project now runs entirely in the browser with HTML, CSS, and JavaScript. It provides a working chatbot experience without needing Python or a backend server.</p>
       </div>
-      <div class="card">
-        <h3>Run object tracking</h3>
-        <p><code>python object_detection_tracking.py --source 0</code></p>
+      <div class="hero-card">
+        <h2>What changed</h2>
+        <ul>
+          <li>Built a fully static GitHub Pages UI</li>
+          <li>Removed the need for Flask/Python runtime</li>
+          <li>Added a browser-based music idea generator</li>
+        </ul>
       </div>
-    </div>
+    </section>
 
-    <h2>Project files</h2>
-    <ul>
-      <li><strong>README.md</strong> — setup instructions and usage details</li>
-      <li><strong>train_music_lstm.py</strong> — music generation training script</li>
-      <li><strong>object_detection_tracking.py</strong> — YOLO-based detection and tracking demo</li>
-      <li><strong>requirements.txt</strong> — Python dependencies</li>
-    </ul>
+    <section class="info-grid">
+      <article class="panel">
+        <h3>Available on GitHub Pages</h3>
+        <p>Chatbot FAQ responses, interactive prompts, and a JavaScript music idea generator work directly in the browser.</p>
+      </article>
+      <article class="panel">
+        <h3>Not available without Python</h3>
+        <p>Model training, MIDI file generation, and real object tracking require a server-side Python environment and are not available here.</p>
+      </article>
+    </section>
 
-    <h2>GitHub Pages</h2>
-    <p>This site is published through GitHub Pages from the <strong>docs</strong> folder. You can open the repository here:</p>
-    <p><a href="https://github.com/krishnaveer78/music-generation-project" target="_blank" rel="noopener">View the GitHub repository</a></p>
+    <section class="chat-panel">
+      <div class="chat-header">
+        <h2>Project assistant</h2>
+        <span class="status">Online</span>
+      </div>
+      <div id="chatMessages" class="chat-messages"></div>
+      <div class="quick-actions">
+        <button class="chip" data-message="Tell me about this project">About the project</button>
+        <button class="chip" data-message="Generate a sample melody">Generate melody</button>
+        <button class="chip" data-message="What features are unavailable on GitHub Pages?">Unavailable features</button>
+      </div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" placeholder="Ask about the project or request a melody..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
   </main>
+
+  <script src="./assets/app.js"></script>
 </body>
 </html>
